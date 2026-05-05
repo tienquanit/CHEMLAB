@@ -1,0 +1,198 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated color theme for preschool curriculum website - warm, friendly, modern pastels */
+  --background: oklch(0.98 0.01 70);
+  --foreground: oklch(0.25 0.02 40);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.25 0.02 40);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.25 0.02 40);
+  --primary: oklch(0.65 0.12 160);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.75 0.15 40);
+  --secondary-foreground: oklch(0.25 0.02 40);
+  --muted: oklch(0.92 0.02 70);
+  --muted-foreground: oklch(0.55 0.02 40);
+  --accent: oklch(0.72 0.18 15);
+  --accent-foreground: oklch(1 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.577 0.245 27.325);
+  --border: oklch(0.92 0.02 70);
+  --input: oklch(0.96 0.01 70);
+  --ring: oklch(0.65 0.12 160);
+  --chart-1: oklch(0.65 0.12 160);
+  --chart-2: oklch(0.72 0.18 15);
+  --chart-3: oklch(0.75 0.15 40);
+  --chart-4: oklch(0.7 0.15 280);
+  --chart-5: oklch(0.68 0.14 60);
+  --radius: 0.75rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.25 0.02 40);
+  --sidebar-primary: oklch(0.65 0.12 160);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.92 0.02 70);
+  --sidebar-accent-foreground: oklch(0.25 0.02 40);
+  --sidebar-border: oklch(0.92 0.02 70);
+  --sidebar-ring: oklch(0.65 0.12 160);
+}
+
+.dark {
+  --background: oklch(0.2 0.01 40);
+  --foreground: oklch(0.95 0.01 70);
+  --card: oklch(0.25 0.01 40);
+  --card-foreground: oklch(0.95 0.01 70);
+  --popover: oklch(0.25 0.01 40);
+  --popover-foreground: oklch(0.95 0.01 70);
+  --primary: oklch(0.68 0.14 160);
+  --primary-foreground: oklch(0.2 0.01 40);
+  --secondary: oklch(0.78 0.16 40);
+  --secondary-foreground: oklch(0.2 0.01 40);
+  --muted: oklch(0.35 0.01 40);
+  --muted-foreground: oklch(0.7 0.02 70);
+  --accent: oklch(0.75 0.19 15);
+  --accent-foreground: oklch(0.2 0.01 40);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.35 0.01 40);
+  --input: oklch(0.3 0.01 40);
+  --ring: oklch(0.68 0.14 160);
+  --chart-1: oklch(0.68 0.14 160);
+  --chart-2: oklch(0.75 0.19 15);
+  --chart-3: oklch(0.78 0.16 40);
+  --chart-4: oklch(0.72 0.15 280);
+  --chart-5: oklch(0.7 0.15 60);
+  --sidebar: oklch(0.25 0.01 40);
+  --sidebar-foreground: oklch(0.95 0.01 70);
+  --sidebar-primary: oklch(0.68 0.14 160);
+  --sidebar-primary-foreground: oklch(0.2 0.01 40);
+  --sidebar-accent: oklch(0.35 0.01 40);
+  --sidebar-accent-foreground: oklch(0.95 0.01 70);
+  --sidebar-border: oklch(0.35 0.01 40);
+  --sidebar-ring: oklch(0.68 0.14 160);
+}
+
+@theme inline {
+  --font-heading: var(--font-inter), "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-inter), monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-primary-50: var(--color-teal-50);
+  --color-primary-100: var(--color-teal-100);
+  --color-primary-200: var(--color-teal-200);
+  --color-primary-300: var(--color-teal-300);
+  --color-primary-400: var(--color-teal-400);
+  --color-primary-500: var(--color-teal-500);
+  --color-primary-600: var(--color-teal-600);
+  --color-primary-700: var(--color-teal-700);
+  --color-primary-800: var(--color-teal-800);
+  --color-primary-900: var(--color-teal-900);
+  --color-primary-950: var(--color-teal-950);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+/* Enhanced typography with better font sizes and weights for teacher readability */
+@layer components {
+  .text-title {
+    @apply text-3xl md:text-4xl font-bold tracking-tight font-heading;
+  }
+  .text-heading {
+    @apply text-2xl md:text-2xl font-semibold font-heading;
+  }
+  .text-subheading {
+    @apply text-xl font-semibold font-heading;
+  }
+  .text-body {
+    @apply text-lg leading-relaxed font-body;
+  }
+  .text-label {
+    @apply text-base font-semibold font-heading;
+  }
+  .text-small {
+    @apply text-sm font-medium font-body;
+  }
+}
+/* Custom Table Styles for AI Lesson Plans */
+.prose table {
+  @apply border-collapse border border-gray-300 w-full my-6 bg-white shadow-sm;
+}
+.prose thead {
+  @apply bg-blue-50;
+}
+.prose th {
+  @apply border border-gray-300 px-4 py-3 text-left font-bold text-blue-900 bg-blue-50/50;
+  min-width: 120px;
+}
+.prose td {
+  @apply border border-gray-300 px-4 py-3 text-sm leading-relaxed align-top text-gray-700;
+  vertical-align: top;
+}
+.prose tr:nth-child(even) {
+  @apply bg-gray-50/30;
+}
+.prose p {
+  @apply my-1;
+}
+.prose ul {
+  @apply my-1 list-disc pl-4;
+}
+.prose li {
+  @apply my-0.5;
+}
+
+/* Custom Animation for Loading Bar */
+@keyframes progress {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(0%); }
+  100% { transform: translateX(100%); }
+}
+.animate-progress {
+  animation: progress 2s infinite linear;
+}
