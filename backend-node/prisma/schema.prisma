@@ -1,0 +1,114 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                   Int          @id @default(autoincrement())
+  email                String       @unique
+  password             String
+  role                 String       @default("user")
+  createdAt            DateTime     @default(now())
+  full_name            String?
+  resetPasswordExpires DateTime?
+  resetPasswordToken   String?
+  assignments          Assignment[] @relation("StudentAssignments")
+  examResults          ExamResult[]
+  lessons              Lesson[]
+  orders               Order[]
+  quizzes              Quiz[]       @relation("AdminQuizzes")
+  studyLogs            StudyLog[]
+}
+
+model Lesson {
+  id          Int      @id @default(autoincrement())
+  title       String
+  description String
+  price       Float
+  fileUrl     String
+  createdBy   Int
+  createdAt   DateTime @default(now())
+  admin       User     @relation(fields: [createdBy], references: [id])
+  orders      Order[]
+}
+
+model Order {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  lessonId  Int
+  status    String   @default("pending")
+  createdAt DateTime @default(now())
+  lesson    Lesson   @relation(fields: [lessonId], references: [id])
+  user      User     @relation(fields: [userId], references: [id])
+}
+
+model Quiz {
+  id                Int            @id @default(autoincrement())
+  title             String
+  description       String?
+  createdBy         Int
+  isGlobal          Boolean        @default(false)
+  startTime         DateTime?
+  endTime           DateTime?
+  createdAt         DateTime       @default(now())
+  resultsReleasedAt DateTime?
+  assignments       Assignment[]
+  examResults       ExamResult[]
+  admin             User           @relation("AdminQuizzes", fields: [createdBy], references: [id])
+  questions         QuizQuestion[]
+}
+
+model QuizQuestion {
+  id                  Int      @id @default(autoincrement())
+  text                String
+  type                String   @default("multiple_choice")
+  options             String
+  correctAnswerIndex  Int?
+  correctAnswerString String?
+  difficulty          String
+  explanation         String?
+  quizId              Int?
+  topic               String?
+  createdAt           DateTime @default(now())
+  quiz                Quiz?    @relation(fields: [quizId], references: [id])
+}
+
+model ExamResult {
+  id              Int      @id @default(autoincrement())
+  userId          Int
+  quizId          Int?
+  score           Int
+  totalQuestions  Int
+  timeTaken       Int
+  answers         String
+  cheatViolations String?
+  aiFeedback      String?
+  createdAt       DateTime @default(now())
+  quiz            Quiz?    @relation(fields: [quizId], references: [id])
+  user            User     @relation(fields: [userId], references: [id])
+}
+
+model Assignment {
+  id          Int       @id @default(autoincrement())
+  quizId      Int
+  userId      Int
+  status      String    @default("pending")
+  score       Int?
+  completedAt DateTime?
+  createdAt   DateTime  @default(now())
+  user        User      @relation("StudentAssignments", fields: [userId], references: [id])
+  quiz        Quiz      @relation(fields: [quizId], references: [id])
+}
+
+model StudyLog {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  activity  String
+  duration  Int
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id])
+}

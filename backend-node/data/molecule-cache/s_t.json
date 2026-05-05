@@ -1,0 +1,23 @@
+{
+  "valid": true,
+  "englishName": "Iron",
+  "name": "Sắt",
+  "formula": "Fe",
+  "description": "Sắt là một nguyên tố hóa học có ký hiệu Fe và số nguyên tử 26. Đây là một kim loại chuyển tiếp phổ biến, có màu xám bạc và là một trong những nguyên tố quan trọng nhất trong tự nhiên. Sắt có vai trò thiết yếu trong nhiều quá trình sinh học và là thành phần chính của hemoglobin trong máu, giúp vận chuyển oxy trong cơ thể.",
+  "moleculeStructure": "Iron (Fe)\n\n$$$$\n\n2  0  0  0  0  0  0  0  0  0999 V2000\n  0.0000    0.0000    0.0000 Fe 0  0  0  0  0  0  0  0  0  0  0  0\nM  END",
+  "properties": [
+    {
+      "label": "Công thức hóa học",
+      "value": "Fe"
+    },
+    {
+      "label": "Khối lượng mol",
+      "value": "55,845 gam/mol"
+    },
+    {
+      "label": "Trạng thái (điều kiện thường)",
+      "value": "Rắn"
+    }
+  ],
+  "isAiGenerated": true
+}

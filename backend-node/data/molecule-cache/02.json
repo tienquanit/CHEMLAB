@@ -1,0 +1,23 @@
+{
+  "valid": true,
+  "englishName": "Oxygen",
+  "name": "Oxy",
+  "formula": "O2",
+  "description": "Oxygen là một nguyên tố hóa học có vai trò quan trọng trong nhiều quá trình sinh học và hóa học. Nó là một khí không màu, không mùi, không vị, và là thành phần chính của không khí.",
+  "moleculeStructure": "O2 0 2 0 0  0  0  0  0  0999 V2000\n    0.0000    0.0000    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    0.0000    0.0000    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\nM  END\n$$$$",
+  "properties": [
+    {
+      "label": "Công thức hóa học",
+      "value": "O2"
+    },
+    {
+      "label": "Khối lượng mol",
+      "value": "32.00 g/mol"
+    },
+    {
+      "label": "Trạng thái (điều kiện thường)",
+      "value": "Khí"
+    }
+  ],
+  "isAiGenerated": true
+}

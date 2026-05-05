@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "englishName": "Nitric Acid",
+  "name": "Axit Nitric",
+  "formula": "HNO3",
+  "description": "Axit nitric là một chất lỏng không màu, có tính ăn mòn cao và thường được sử dụng trong công nghiệp để sản xuất phân bón, thuốc nổ và các hợp chất hóa học khác.",
+  "moleculeStructure": null,
+  "properties": [
+    {
+      "label": "Công thức hóa học",
+      "value": "HNO3"
+    },
+    {
+      "label": "Khối lượng mol",
+      "value": "63.01 g/mol"
+    },
+    {
+      "label": "Trạng thái (đk thường)",
+      "value": "Lỏng"
+    }
+  ]
+}

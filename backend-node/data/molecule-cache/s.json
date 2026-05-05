@@ -1,0 +1,23 @@
+{
+  "valid": true,
+  "englishName": "Sulfur",
+  "name": "Lưu huỳnh",
+  "formula": "S",
+  "description": "Sulfur là một nguyên tố hóa học có biểu tượng là S và số nguyên tử 16. Nó là một chất không màu, không mùi, và có thể tìm thấy ở trạng thái rắn trong tự nhiên. Sulfur có vai trò quan trọng trong nhiều phản ứng hóa học và được sử dụng rộng rãi trong công nghiệp.",
+  "moleculeStructure": "Sulfur 1 1 0 0\nS 0.000000 0.000000 0.000000\nM  END\n$$$$",
+  "properties": [
+    {
+      "label": "Công thức hóa học",
+      "value": "S"
+    },
+    {
+      "label": "Khối lượng mol",
+      "value": "32,065 g/mol"
+    },
+    {
+      "label": "Trạng thái (điều kiện thường)",
+      "value": "Rắn"
+    }
+  ],
+  "isAiGenerated": true
+}

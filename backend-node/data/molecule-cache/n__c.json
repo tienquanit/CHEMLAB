@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "englishName": "Water",
+  "name": "Nước",
+  "formula": "H2O",
+  "description": "Nước là một chất lỏng không màu, không mùi, không vị, là thành phần chính của các đại dương, hồ, sông và các nguồn nước tự nhiên khác trên Trái Đất. Nó là một chất hòa tan tuyệt vời và là chất nền cho hầu hết các phản ứng hóa học và sinh học.",
+  "moleculeStructure": null,
+  "properties": [
+    {
+      "label": "Công thức hóa học",
+      "value": "H2O"
+    },
+    {
+      "label": "Khối lượng mol",
+      "value": "18,01528 g/mol"
+    },
+    {
+      "label": "Trạng thái (điều kiện thường)",
+      "value": "Lỏng"
+    }
+  ]
+}
